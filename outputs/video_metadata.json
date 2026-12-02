@@ -1,0 +1,25 @@
+{
+  "source_video": "video_of_finger.MOV",
+  "opencv_backend": "FFMPEG",
+  "reported_fps": 29.97814767852807,
+  "reported_frame_count": 1852,
+  "decoded_frame_count": 1852,
+  "decoded_frame_width": 1080,
+  "decoded_frame_height": 1920,
+  "timestamp_source": "decoder presentation timestamps (CAP_PROP_POS_MSEC), zero-based",
+  "first_frame_time_seconds": 0.0,
+  "last_frame_time_seconds": 61.745000000000005,
+  "estimated_duration_seconds_from_count_and_fps": 61.778333333333336,
+  "minimum_frame_interval_seconds": 0.03333333333332433,
+  "maximum_frame_interval_seconds": 0.0350000000000108,
+  "mean_grayscale_minimum": 53.58850742669753,
+  "mean_grayscale_maximum": 70.13571421682099,
+  "mean_grayscale_average": 60.47373736090696,
+  "spatial_measurement": "mean of all pixels after cv2.COLOR_BGR2GRAY",
+  "temporal_processing": "raw per-frame values",
+  "versions": {
+    "opencv": "5.1.0",
+    "numpy": "2.3.5",
+    "matplotlib": "3.11.2"
+  }
+}
