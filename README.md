@@ -15,6 +15,8 @@ The individual notebooks use paths relative to the repository root. If your Jupy
 
 Project data are in [data/](data/), with plots and processing outputs in [figures/](figures/) and [outputs/](outputs/).
 
+The original fingertip video is stored with Git LFS. After cloning, run `git lfs pull` from the repository root to download `data/video_of_finger.MOV` before running the video extraction cells.
+
 ## AI declaration
 
 OpenAI Codex (`gpt-6.1-sol`) was used to generate and debug the video-extraction code, run validation checks and draft the explanation of that step in the notebook. OpenAI Codex (`gpt-6.2-sol`) assisted with drafting and revising the report, finding references, editing the discussion of contact pressure and ECG validation, and inserting a figure. OpenAI Codex also helped organise the repository and write this README.
